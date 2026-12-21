@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Central de Links</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="top">
+    <img src="icons/icon-32.png" alt="" width="22" height="22">
+    <strong>Central de Links</strong>
+  </header>
+
+  <!-- Não autenticado -->
+  <section id="view-login" hidden>
+    <p class="hint">Entre com o seu nick e senha da Central.</p>
+    <form id="form-login">
+      <label>Nick<input id="login-nick" autocomplete="username" required></label>
+      <label>Senha<input id="login-pass" type="password" autocomplete="current-password" required></label>
+      <button type="submit" class="primary">Entrar</button>
+      <p class="error" id="login-error" hidden></p>
+    </form>
+  </section>
+
+  <!-- Autenticado -->
+  <section id="view-app" hidden>
+    <div class="me">Conectado como <b id="me-nick"></b></div>
+
+    <button id="btn-save" class="primary">＋ Salvar esta página</button>
+    <div class="row">
+      <button id="btn-copy" class="ghost">Copiar link público</button>
+      <button id="btn-refresh" class="ghost">Atualizar</button>
+    </div>
+    <p class="status" id="status" hidden></p>
+
+    <h2 class="sec">Meus links</h2>
+    <ul id="links" class="links"></ul>
+    <p class="hint" id="links-empty" hidden>Nenhum link ainda.</p>
+
+    <footer><button id="btn-logout" class="linkbtn">Sair</button></footer>
+  </section>
+
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

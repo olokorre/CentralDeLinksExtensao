@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Central de Links",
+  "version": "0.1.0",
+  "description": "Salve a página atual na sua Central de Links em um clique.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Central de Links",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": ["storage", "activeTab", "tabs"],
+  "host_permissions": ["https://api.centraldelinks.xyz/*"]
+}
