@@ -10,12 +10,24 @@ sem abrir o site. Também lista os seus links e copia o seu link público.
 - **Copiar link público** — copia `https://centraldelinks.xyz/u/<seu-nick>`.
 - **Login** — entra com o **nick e senha** da Central (o token fica no `chrome.storage.local`).
 
-## Instalar (modo desenvolvedor)
+## Instalar (usuário)
 
-1. Baixe/clone este repositório.
-2. Abra `chrome://extensions`.
+Enquanto a extensão não está publicada na Chrome Web Store, a instalação é pelo
+**modo desenvolvedor**:
+
+1. Baixe o `.zip` em [centraldelinks.xyz/extensao](https://centraldelinks.xyz/extensao)
+   (ou clone este repositório) e descompacte numa pasta.
+2. Abra `chrome://extensions` (no Edge, `edge://extensions`; no Brave, `brave://extensions`).
 3. Ligue o **Modo do desenvolvedor**.
 4. **Carregar sem compactação** e aponte para a pasta do projeto.
+
+O passo a passo ilustrado fica em <https://centraldelinks.xyz/extensao>.
+
+## Firefox
+
+O manifest já traz `browser_specific_settings.gecko` (id + `data_collection_permissions`),
+exigidos pelo addons.mozilla.org para extensões novas desde 03/11/2025. A publicação no
+AMO depende do OK do Andrei; o mesmo pacote serve para Chrome (a chave `gecko` é ignorada lá).
 
 ## Contrato da API
 
